@@ -1,5 +1,6 @@
 using Godot;
 
+//test
 public partial class Player : CharacterBody3D
 {
     // Emitted when the player was hit by a mob.
