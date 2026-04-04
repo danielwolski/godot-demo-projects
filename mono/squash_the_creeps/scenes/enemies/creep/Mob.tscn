@@ -49,7 +49,7 @@ script = ExtResource("1_g64pt")
 [node name="Pivot" type="Node3D" parent="." unique_id=2033835021]
 
 [node name="Character" parent="Pivot" unique_id=461502306 instance=ExtResource("2_e23op")]
-transform = Transform3D(2, -8.0669883e-16, 6.8898565e-16, 6.8898565e-16, 1.9753766, 0.31286964, -8.0669883e-16, -0.31286964, 1.9753766, 2.08165e-12, 0.35, 2.08165e-12)
+transform = Transform3D(1, -4.0334941e-16, 3.4449283e-16, 3.4449283e-16, 0.9876883, 0.15643482, -4.0334941e-16, -0.15643482, 0.9876883, 2.08165e-12, 0.35, 2.08165e-12)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1116390039]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 2.08165e-12, 0.528, 2.08165e-12)
