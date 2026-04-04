@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ds5hcam4onxo3"]
 
 [ext_resource type="PackedScene" uid="uid://52ww431af3a7" path="res://art/player.glb" id="1_feavy"]
-[ext_resource type="Script" uid="uid://8mr1hlskuud" path="res://Player.cs" id="1_q8lbo"]
+[ext_resource type="Script" uid="uid://8mr1hlskuud" path="res://scenes/player/Player.cs" id="1_q8lbo"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_s8xr1"]
 radius = 0.792

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bmhlvby4p0587" path="res://Main.cs" id="1_ecxn0"]
 [ext_resource type="PackedScene" uid="uid://c2umstx7btqjf" path="res://scenes/enemies/creep/Mob.tscn" id="2_fos0i"]
-[ext_resource type="PackedScene" uid="uid://ds5hcam4onxo3" path="res://Player.tscn" id="3_g20lh"]
+[ext_resource type="PackedScene" uid="uid://ds5hcam4onxo3" path="res://scenes/player/Player.tscn" id="3_g20lh"]
 [ext_resource type="FontFile" uid="uid://btfibi8fsxtmv" path="res://fonts/Montserrat-Medium.ttf" id="4_c7ism"]
 [ext_resource type="Script" uid="uid://dhoasvmnw22oo" path="res://ScoreLabel.cs" id="5_61u28"]
 
